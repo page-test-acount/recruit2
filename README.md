@@ -4,10 +4,16 @@
 
 ## 内容
 
-- `index.html`: パスワード入力画面
-- `payload/chunk-*.txt`: 暗号化済みのLP本体データ
+- `index.html`: パスワード入力画面と、暗号化済みのLP本体データ
+- `.nojekyll`: GitHub Pagesでそのまま配信するための設定ファイル
 
-LP本文・CSS・JSは暗号化された状態で保存されています。正しいパスワードを入力すると、ブラウザ上で復号して表示します。
+LP本文・CSS・JSは暗号化された状態で `index.html` 内に保存されています。正しいパスワードを入力すると、ブラウザ上で復号して表示します。
+
+## 公開URL
+
+GitHub Pagesを `main` ブランチの `/(root)` から公開すると、以下のURLで表示されます。
+
+https://page-test-acount.github.io/recruit2/
 
 ## 注意
 
